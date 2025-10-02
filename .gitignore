@@ -11,3 +11,5 @@ wheels/
 .env
 *.xlsx
 .DS_Store
+*.json
+*.jsonl
